@@ -7,8 +7,8 @@
 // ── STEP 1: API KEYS (get these for free, see comments) ──
 // Google Safe Browsing: https://developers.google.com/safe-browsing
 // VirusTotal: sign up at virustotal.com → API keys section
-const GOOGLE_API_KEY   = "AIzaSyB6XpJUIxozQF8MQQGiAhhKwUNDuKJDaik";
-const VIRUSTOTAL_KEY   = "12e6bef52710a2f1e333ab0fa10efb554da730b2e52e60605f2f227a24aaa871";
+const GOOGLE_API_KEY   = "Google API KEY";
+const VIRUSTOTAL_KEY   = "VirusTotal API KEY";
 
 // ── STEP 2: LISTEN FOR MESSAGES FROM POPUP ──
 // When your friend's popup.html asks for a check, this fires
@@ -162,7 +162,7 @@ async function checkDomainAge(url) {
     // Using whoisfreaks free API (sign up for free key)
     // Alternative: jsonwhois.com, whoisxml API
     const res  = await fetch(
-      `https://api.whoisfreaks.com/v1.0/whois?apiKey=361d93175ec64b67855181a8f514e85f&whois=live&domainName=${domain}`
+      `https://api.whoisfreaks.com/v1.0/WHIS API KEY&whois=live&domainName=${domain}`
     );
     const data = await res.json();
 
